@@ -1,0 +1,39 @@
+Kevin@DESKTOP-900GBHC MINGW64 ~/Desktop/Progra IV/Primer-Tp
+$ ng -- version
+Option '--' has been specified multiple times. The value 'version' will be used.
+
+Kevin@DESKTOP-900GBHC MINGW64 ~/Desktop/Progra IV/Primer-Tp
+$ ng --version
+19.2.5
+
+Kevin@DESKTOP-900GBHC MINGW64 ~/Desktop/Progra IV/Primer-Tp
+$ node --v
+C:/Program Files/nodejs/node.exe: bad option: --v
+
+Kevin@DESKTOP-900GBHC MINGW64 ~/Desktop/Progra IV/Primer-Tp
+$ node --version
+v22.14.0
+
+Kevin@DESKTOP-900GBHC MINGW64 ~/Desktop/Progra IV/Primer-Tp
+$ npm install -g @angular/cli
+
+added 120 packages, removed 46 packages, and changed 227 packages in 2m
+
+66 packages are looking for funding
+  run `npm fund` for details
+
+Kevin@DESKTOP-900GBHC MINGW64 ~/Desktop/Progra IV/Primer-Tp
+$ ng --version
+20.2.0
+
+Kevin@DESKTOP-900GBHC MINGW64 ~/Desktop/Progra IV/Primer-Tp
+$ ng new trabajo-practico
+ Would you like to enable autocompletion? This will set up your terminal so pressing TAB while typing Angular CLI commands will show possible options  
+and autocomplete arguments. (Enabling autocompletion will modify configuration files in your home directory.) Yes
+Appended `source <(ng completion script)` to `C:\Users\Kevin\.bashrc`. Restart your terminal or run the following to autocomplete `ng` commands:
+
+    source <(ng completion script)
+✔ Which stylesheet format would you like to use? CSS             [ https://developer.mozilla.org/docs/Web/CSS                     ]
+✔ Do you want to enable Server-Side Rendering (SSR) and Static Site Generation (SSG/Prerendering)? No
+✔ Do you want to create a 'zoneless' application without zone.js? Yes
+✔ Which AI tools do you want to configure with Angular best practices? https://angular.dev/ai/develop-with-ai None
