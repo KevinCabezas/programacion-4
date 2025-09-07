@@ -1,11 +1,13 @@
 import { Component, signal } from '@angular/core';
 import { RouterLink, RouterOutlet } from '@angular/router';
 import { FormsModule } from '@angular/forms';
-import { Login } from "./login/login";
+import { Bienvenida } from './pages/bienvenida/bienvenida';
+import { Error } from './pages/error/error';
+import { Auth } from './pages/auth/auth';
 
 @Component({
   selector: 'app-root', //nombre de la etiqueta que instancia el componente 
-  imports: [RouterOutlet, FormsModule, Login, RouterLink],
+  imports: [RouterOutlet, FormsModule, RouterLink],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
